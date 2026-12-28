@@ -1,0 +1,55 @@
+{
+ "checker_version": "67eb820f4b6e",
+ "correct_steps": 56,
+ "wrong_steps": 580,
+ "generated": {
+  "wrong": 580,
+  "still true": 6
+ },
+ "labels": {
+  "correct": {
+   "numbers": {
+    "verified": 31,
+    "numerically_checked": 2
+   },
+   "vectors and matrices": {
+    "numerically_checked": 23
+   }
+  },
+  "wrong": {
+   "numbers": {
+    "contradicted": 439
+   },
+   "vectors and matrices": {
+    "contradicted": 141
+   }
+  }
+ },
+ "wrong_by_kind": {
+  "dropped factor": 127,
+  "flipped sign": 64,
+  "changed function": 22,
+  "swapped symbol": 176,
+  "dropped term": 102,
+  "changed number": 72,
+  "dropped power": 10,
+  "swapped order": 1,
+  "dropped inv": 6
+ },
+ "wrong_shown_as_confirmed": [],
+ "not_decided": [],
+ "sympy_only_on_correct_steps": {
+  "right": 31,
+  "wrong": 2,
+  "can't check": 23
+ },
+ "seconds_per_step": {
+  "median": 0.001,
+  "p95": 0.017,
+  "max": 3.41
+ },
+ "run_seconds": {
+  "make": 1.2,
+  "check": 4.7
+ }
+}

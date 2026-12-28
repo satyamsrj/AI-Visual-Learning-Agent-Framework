@@ -1,0 +1,17 @@
+\documentclass{article}
+\newcommand{\loss}{L}
+\begin{document}
+\section{A one-weight model}
+We predict $y$ with a single weight $w$ and measure the squared error
+\begin{equation}\label{eq:loss} \loss(w) = (w x - y)^2 . \end{equation}
+Differentiating gives
+\begin{equation}\label{eq:grad} \frac{\partial \loss}{\partial w} = 2x(wx - y) . \end{equation}
+We then move $w$ against the slope, with learning rate $\eta$:
+\begin{equation}\label{eq:update} w \leftarrow w - \eta \, 2x(wx - y) . \end{equation}
+\section{The sigmoid}
+The sigmoid $\sigma(z) = 1/(1+e^{-z})$ has a simple slope:
+\begin{equation}\label{eq:sigmoid} \sigma'(z) = \sigma(z)\,(1 - \sigma(z)) . \end{equation}
+\section{Many weights}
+With a data matrix $X$ and weights $w$, the gradient of $\|Xw - y\|^2$ is
+\begin{equation}\label{eq:matrix} \nabla_w L = 2X^\top (Xw - y) . \end{equation}
+\end{document}

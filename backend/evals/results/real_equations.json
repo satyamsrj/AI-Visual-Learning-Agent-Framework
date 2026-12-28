@@ -1,0 +1,536 @@
+{
+ "checker_version": "67eb820f4b6e",
+ "lines": 57,
+ "labels": {
+  "part": 3,
+  "outside": 15,
+  "full": 6,
+  "define": 33
+ },
+ "check_results": {
+  "numerically_checked": 4,
+  "verified": 7
+ },
+ "rows": [
+  {
+   "paper": "2304.00803",
+   "block": "b071",
+   "tex": "\\Vert T{\\bf y}_1 - T{\\bf y}_2 \\Vert_\\infty = \\Vert \\gamma A({\\bf y}_1 - {\\bf y}_2) \\Vert_\\infty \\leq \\gamma \\Vert{\\bf y}_1 - {\\bf y}_2 \\Vert_\\infty.",
+   "label": "part",
+   "why": "the infinity norm and the inequality",
+   "checks": [
+    {
+     "step": "(r+g*(A@u))-(r+g*(A@v)) | g*(A@(u-v)) | rewrite | A[n,n] r[n] u[n] v[n] g",
+     "status": "numerically_checked",
+     "note": "Agreed at 50 random points."
+    }
+   ]
+  },
+  {
+   "paper": "2304.00803",
+   "block": "b146",
+   "tex": "V_\\pi(x_i) = Q_\\pi(x_i,\\pi(x_i)) .",
+   "label": "outside",
+   "why": "value functions",
+   "checks": []
+  },
+  {
+   "paper": "2304.00803",
+   "block": "b213",
+   "tex": "{\\bf z}_t = \\gamma\\lambda{\\bf z}_{t-1} + {\\bf y}_t .",
+   "label": "full",
+   "why": "",
+   "checks": [
+    {
+     "step": "sum(i,1,t,(g*l)**(t-i)*y[i]) | g*l*sum(i,1,t-1,(g*l)**(t-1-i)*y[i])+y[t] | rewrite | y[t] g l",
+     "status": "numerically_checked",
+     "note": "Agreed at 50 random points."
+    }
+   ]
+  },
+  {
+   "paper": "2410.07066",
+   "block": "b171",
+   "tex": "p_{\\theta} \\left(\\mathbf{x}_{0:T}\\right) = p \\left(\\mathbf{x}_T \\right) \\prod_{t=1}^T p_\\theta \\left( \\mathbf{x}_{t-1} | \\mathbf{x}_t \\right) ,",
+   "label": "define",
+   "why": "",
+   "checks": []
+  },
+  {
+   "paper": "2410.07066",
+   "block": "b333",
+   "tex": "\\text{AUC} = \\text{Area Under the ROC Curve}.",
+   "label": "define",
+   "why": "",
+   "checks": []
+  },
+  {
+   "paper": "2410.07066",
+   "block": "b487",
+   "tex": "= \\frac{(1-\\Bar{\\alpha}_{t-1}) \\sqrt{\\alpha_t} }{ 1-\\Bar{\\alpha}_{t}} \\mathbf{x}_t + \\frac{\\sqrt{\\Bar{\\alpha}_{t-1} } \\beta_t }{1-\\Bar{\\alpha}_{t}} \\left( \\frac{1}{\\sqrt{\\Bar{\\alpha}_t}} (\\mathbf{x}_t - \\sqrt{1-\\Bar{\\alpha}_t} \\boldsymbol{\\epsilon}_t ) \\right) ,",
+   "label": "full",
+   "why": "",
+   "checks": [
+    {
+     "step": "(1-b0)*sqrt(a)/(1-b)*x+sqrt(b0)*c/(1-b)*((x-sqrt(1-b)*e)/sqrt(b)) | (1-b0)*sqrt(a)/(1-b)*x+sqrt(b0)*c/(1-b)*(1/sqrt(b)*(x-sqrt(1-b)*e)) | rewrite | a+ b+ b0+ c+ x e | b < 1 ; b0 < 1",
+     "status": "verified",
+     "note": "Proved wherever both sides are defined."
+    }
+   ]
+  },
+  {
+   "paper": "2310.06251",
+   "block": "b059",
+   "tex": "\\min_{\\theta} l(\\theta) := \\dfrac{1}{n} \\sum_{i=1}^n \\log p(y_i, f(x_i, \\theta))",
+   "label": "define",
+   "why": "",
+   "checks": []
+  },
+  {
+   "paper": "2310.06251",
+   "block": "b068",
+   "tex": "l(\\theta) = \\sum_{i=1}^n (y_i - \\theta_0 - \\theta_1 x_i)^2.",
+   "label": "define",
+   "why": "",
+   "checks": []
+  },
+  {
+   "paper": "2310.06251",
+   "block": "b072",
+   "tex": "\\nabla l(\\theta) = -2 X^T (y - X \\theta).",
+   "label": "full",
+   "why": "",
+   "checks": [
+    {
+     "step": "(y-X@t)@(y-X@t) | -2*transpose(X)@(y-X@t) | differentiate:t | X[n,m] y[n] t[m]",
+     "status": "numerically_checked",
+     "note": "Agreed at 50 random points."
+    }
+   ]
+  },
+  {
+   "paper": "2408.04149",
+   "block": "b086",
+   "tex": "h^D(A):=\\frac{1}{\\tau}\\int_0^\\tau \\frac{|\\partial(\\Phi^t(A))|}{|\\Phi^t(A)|}\\ dt,",
+   "label": "define",
+   "why": "",
+   "checks": []
+  },
+  {
+   "paper": "2408.04149",
+   "block": "b094",
+   "tex": "\\int_M (\\Delta^D f)\\tilde{f}\\ dV_e=\\lambda\\int_M f\\tilde{f}\\ dV_e\\mbox{ for all test functions $\\tilde{f}$.}",
+   "label": "outside",
+   "why": "integrals over a manifold",
+   "checks": []
+  },
+  {
+   "paper": "2408.04149",
+   "block": "b101",
+   "tex": "D^{t_l}_{ij}:=-\\int_{\\Phi^{t_l}(M)} \\nabla\\varphi^{t_l}_i\\cdot \\nabla\\varphi^{t_l}_j\\ dV_e,",
+   "label": "define",
+   "why": "",
+   "checks": []
+  },
+  {
+   "paper": "2202.00665",
+   "block": "b031",
+   "tex": "\\hat y^{t}_\\theta \\vcentcolon=\\hat y^{t-1}_\\theta - \\alpha \\nabla_y f(\\hat y^{t-1}_\\theta; x) \\qquad t\\in\\{1\\ldots,K\\},",
+   "label": "define",
+   "why": "",
+   "checks": []
+  },
+  {
+   "paper": "2202.00665",
+   "block": "b298",
+   "tex": "y^{t+1}\\vcentcolon=y^t - \\left(\\mathrm{D}_y g(y^t)\\right)^{-1} g(y^t).",
+   "label": "define",
+   "why": "",
+   "checks": []
+  },
+  {
+   "paper": "2202.00665",
+   "block": "b421",
+   "tex": "= -Q(x, u) + \\log {\\mathcal{Z}}_x + C",
+   "label": "full",
+   "why": "",
+   "checks": [
+    {
+     "step": "-log(1/Z*exp(Q))+C | -Q+log(Z)+C | rewrite | Q C Z+",
+     "status": "verified",
+     "note": "Proved wherever both sides are defined."
+    }
+   ]
+  },
+  {
+   "paper": "2006.04916",
+   "block": "b041",
+   "tex": "\\lambda_{i,c} \\equiv p(c|x_i) = \\frac{p(c)p(x_i|c)}{\\sum^k_{j=1}p(j)p(x_i|j)} = \\frac{\\pi_c\\mathcal{N}(x_i|\\mu_c, \\Sigma_c)}{\\sum^k_{j=1}\\pi_j\\mathcal{N}(x_i|\\mu_j, \\Sigma_j)}",
+   "label": "outside",
+   "why": "probability rules",
+   "checks": []
+  },
+  {
+   "paper": "2006.04916",
+   "block": "b049",
+   "tex": "\\pi_c = \\frac{n_c}{n}",
+   "label": "full",
+   "why": "",
+   "checks": [
+    {
+     "step": "k/p-n | k/n | solve:p | k+ n+ p+",
+     "status": "verified",
+     "note": "Proved wherever both sides are defined."
+    }
+   ]
+  },
+  {
+   "paper": "2006.04916",
+   "block": "b271",
+   "tex": "= \\frac{\\sum_{x_j \\in N_\\epsilon(x_i)}x_j}{|N_\\epsilon(x_i)|}",
+   "label": "outside",
+   "why": "sums over sets",
+   "checks": []
+  },
+  {
+   "paper": "2409.02668",
+   "block": "b1753",
+   "tex": "\\gamma(t) = \\int_0^{+\\infty} \\Omega_d(t\\lambda) d\\mu(\\lambda)",
+   "label": "outside",
+   "why": "integrals with a general measure",
+   "checks": []
+  },
+  {
+   "paper": "2409.02668",
+   "block": "b4219",
+   "tex": "\\sum_{s=2}^t |v_{s-1,t} \\alpha_{s} - v_{s,t} \\alpha_{s+1}| \\leq \\sum_{s=2}^t v_{st} (\\alpha_s - \\alpha_{s+1}) + \\sum_{s=2}^t v_{st}2\\mu \\alpha_s^2.",
+   "label": "outside",
+   "why": "an inequality",
+   "checks": []
+  },
+  {
+   "paper": "2409.02668",
+   "block": "b6606",
+   "tex": "\\Delta_\\beta(A_1, \\ldots, A_p) = \\sum_{k=1}^n D_\\beta(A_k)",
+   "label": "outside",
+   "why": "sums over sets",
+   "checks": []
+  },
+  {
+   "paper": "2301.08028",
+   "block": "b019",
+   "tex": "P(\\tau) = P_0(s_0) \\prod_{t=0}^{N-1} \\pi(a_t|s_t) P(s_{t+1} |s_t, a_t).",
+   "label": "define",
+   "why": "",
+   "checks": []
+  },
+  {
+   "paper": "2301.08028",
+   "block": "b212",
+   "tex": "J_{\\mathrm{BC}}(\\mathcal{D}, \\pi) = \\mathbb{E}_{s,a \\sim \\mathcal{D}} [ \\log \\pi(a|s) ] .",
+   "label": "define",
+   "why": "",
+   "checks": []
+  },
+  {
+   "paper": "2301.08028",
+   "block": "b272",
+   "tex": "\\nabla_\\phi J_{\\theta}(\\mathcal{D}, \\pi_\\phi) = \\sum_{a_t, s_t \\in \\mathcal{D}} \\nabla_\\phi Q_{\\theta}(s_t, \\pi_{\\phi}(a_t|s_t)),",
+   "label": "define",
+   "why": "",
+   "checks": []
+  },
+  {
+   "paper": "2103.01327",
+   "block": "b153",
+   "tex": "= {\\mathbb E}_{q_\\lambda}\\left[\\nabla_\\lambda \\log q_\\lambda(\\theta)\\times\\log\\frac{p(\\theta)p(y|\\theta)}{q_\\lambda(\\theta)}\\right]",
+   "label": "outside",
+   "why": "expectations",
+   "checks": []
+  },
+  {
+   "paper": "2103.01327",
+   "block": "b240",
+   "tex": "\\nabla_\\lambda\\log q_\\lambda(\\theta)=\\Big(\\frac{\\mu-\\mu_\\mu}{\\sigma_\\mu^2},-\\frac{1}{2\\sigma_\\mu^2}+\\frac{(\\mu-\\mu_\\mu)^2}{2\\sigma_\\mu^4},\\log\\beta_{\\sigma^2}-\\frac{\\Gamma'(\\alpha_{\\sigma^2})}{\\Gamma(\\alpha_{\\sigma^2})}-\\log\\sigma^2,\\frac{\\alpha_{\\sigma^2}}{\\beta_{\\sigma^2}}-\\frac{1}{\\sigma^2} \\Big)",
+   "label": "part",
+   "why": "the entry with the digamma function",
+   "checks": [
+    {
+     "step": "-log(s)/2-(m-u)**2/(2*s) | (m-u)/s | differentiate:u | m u s+",
+     "status": "verified",
+     "note": "Proved wherever both sides are defined."
+    },
+    {
+     "step": "-log(s)/2-(m-u)**2/(2*s) | -1/(2*s)+(m-u)**2/(2*s**2) | differentiate:s | m u s+",
+     "status": "verified",
+     "note": "Proved wherever both sides are defined."
+    },
+    {
+     "step": "a*log(b)-(a+1)*log(v)-b/v | a/b-1/v | differentiate:b | a+ b+ v+",
+     "status": "verified",
+     "note": "Proved wherever both sides are defined."
+    }
+   ]
+  },
+  {
+   "paper": "2103.01327",
+   "block": "b377",
+   "tex": "\\nabla_\\lambda\\text{\\rm LB}(\\lambda)={\\mathbb E}_{q_\\varepsilon}\\begin{pmatrix}\\nabla_\\theta h_\\lambda(\\mu+\\varepsilon_1b+c\\circ\\varepsilon_2)\\\\ \\varepsilon_1 \\nabla_\\theta h_\\lambda(\\mu+\\varepsilon_1b+c\\circ\\varepsilon_2)\\\\ \\varepsilon_2 \\circ \\nabla_\\theta h_\\lambda(\\mu+\\varepsilon_1b+c\\circ\\varep",
+   "label": "outside",
+   "why": "expectations",
+   "checks": []
+  },
+  {
+   "paper": "2201.03898",
+   "block": "b037",
+   "tex": "\\sigma\\left(x\\right) =\\frac{1}{1+e^{-x}}.",
+   "label": "define",
+   "why": "",
+   "checks": []
+  },
+  {
+   "paper": "2201.03898",
+   "block": "b046",
+   "tex": "L_{\\textrm{MSE}} = \\textrm{MSE} = \\frac{1}{M}\\sum_{i = 1}^{M}\\left\\vert\\mathbf{x}_{i}-\\tilde{\\mathbf{x}}_{i}\\right\\vert^{2}",
+   "label": "define",
+   "why": "",
+   "checks": []
+  },
+  {
+   "paper": "2201.03898",
+   "block": "b065",
+   "tex": "\\frac{\\partial L_{CE}}{\\partial\\tilde{x}_{j}} = 0",
+   "label": "define",
+   "why": "",
+   "checks": []
+  },
+  {
+   "paper": "2304.10557",
+   "block": "b032",
+   "tex": "A_{n,n'} = \\frac{\\exp \\left( \\bm{x}_n^\\top U_{\\bm{k}}^\\top U_{\\bm{q}}^{} \\bm{x}_{n'} \\right)}{\\sum_{n''=1}^N \\exp \\left(\\bm{x}_{n''}^\\top U_{\\bm{k}}^\\top U_{\\bm{q}}^{} \\bm{x}_{n'}\\right)}.",
+   "label": "define",
+   "why": "",
+   "checks": []
+  },
+  {
+   "paper": "2304.10557",
+   "block": "b067",
+   "tex": "X^{(n)} = \\text{transformer-incremental}(w_{1:n}).",
+   "label": "define",
+   "why": "",
+   "checks": []
+  },
+  {
+   "paper": "2304.10557",
+   "block": "b073",
+   "tex": "p(w_n = w | w_{1:n-1}) = p(w_n = w | \\bm{x}^{(M)}_{n-1}) = \\frac{ \\exp(\\bm{g}_w^\\top \\bm{x}_{n-1}^{(M)}) } {\\sum_{w=1}^W\\exp(\\bm{g}_w^\\top \\bm{x}_{n-1}^{(M)})}.",
+   "label": "define",
+   "why": "",
+   "checks": []
+  },
+  {
+   "paper": "2105.04240",
+   "block": "b3073",
+   "tex": "P(B_k \\mid A) = \\frac{P(A \\mid B_k)P(B_k)}{P(A)} = \\frac{P(A\\mid B_k)P(B_k)}{\\sum_{i=1}^{K}P(A\\mid B_i)P(B_i)}.",
+   "label": "outside",
+   "why": "probability rules",
+   "checks": []
+  },
+  {
+   "paper": "2105.04240",
+   "block": "b4147",
+   "tex": "\\bm{H}_k \\triangleq\\mathcal{X}_k(\\mathcal{X}_k^\\top \\mathcal{X}_k)^{-1} \\mathcal{X}_k^\\top, \\qquad \\widehat{{\\mathbf{y}}}_k \\triangleq \\bm{H}_k {\\mathbf{y}}, \\qquad {\\mathbf{e}}_k = {\\mathbf{y}}- \\widehat{{\\mathbf{y}}}_k, \\qquad \\forall\\, k \\in \\{0, \\ldots, m\\}.",
+   "label": "define",
+   "why": "",
+   "checks": []
+  },
+  {
+   "paper": "2105.04240",
+   "block": "b5171",
+   "tex": "\\phi = \\mu; \\qquad b(\\phi) = \\frac{1}{2} \\phi^2;",
+   "label": "define",
+   "why": "",
+   "checks": []
+  },
+  {
+   "paper": "1810.13163",
+   "block": "b033",
+   "tex": "L^\\text{complete}(G) = L^{\\mathbb N}(n(G)) + L^\\text{uniform}_{n(G)}(G) \\mbox{\\,.}",
+   "label": "define",
+   "why": "",
+   "checks": []
+  },
+  {
+   "paper": "1810.13163",
+   "block": "b045",
+   "tex": "p^\\text{clique}(G; C) = \\text{exp}_2 \\left [ {- L^\\text{clique}(G; C)}\\right]",
+   "label": "define",
+   "why": "",
+   "checks": []
+  },
+  {
+   "paper": "1810.13163",
+   "block": "b046",
+   "tex": "p^\\text{clique*}(G) = \\sum_{C} p^\\text{clique}(G; C)",
+   "label": "define",
+   "why": "",
+   "checks": []
+  },
+  {
+   "paper": "2309.03873",
+   "block": "b138",
+   "tex": "X_{t}=A_\\star X_{t-1}+B_\\star W_t",
+   "label": "define",
+   "why": "",
+   "checks": []
+  },
+  {
+   "paper": "2309.03873",
+   "block": "b643",
+   "tex": "\\overset{(i)}{=}\\int_{\\mathbb{R}^{d_{\\mathsf{X}}\\times d_{\\mathsf{\\eta}}}} \\frac{1}{\\sqrt{(2\\pi)^{d_{\\mathsf{X}}d_{\\mathsf{\\eta}}} \\det(\\Sigma^{-1})^{d_{\\mathsf{\\eta}}}}} \\exp\\ensuremath{\\left( -\\frac{1}{2} \\mathop{\\mathrm{tr}}\\ensuremath{\\left( \\Lambda^\\mathsf{T}\\Sigma \\Lambda\\right)}\\right)} \\exp\\",
+   "label": "outside",
+   "why": "integrals over matrices",
+   "checks": []
+  },
+  {
+   "paper": "2309.03873",
+   "block": "b660",
+   "tex": "\\mathbf{E}M_t(\\Lambda) \\overset{(i)}{=} \\mathbf{E}\\mathbf{E}\\ensuremath{\\left( M_t(\\Lambda) \\vert \\mathcal{F}_{t}\\right)}",
+   "label": "outside",
+   "why": "expectations",
+   "checks": []
+  },
+  {
+   "paper": "2205.01138",
+   "block": "b029",
+   "tex": "\\mathbf{z}_i=\\sum_j \\text{softmax}\\left(\\frac{\\color{myorange}\\mathbf{q}\\normalcolor_i^T\\color{mygreen}\\mathbf{k}\\normalcolor_j}{\\sqrt{d_q}}\\right)\\color{mypurple}\\mathbf{v}\\normalcolor_j.",
+   "label": "define",
+   "why": "",
+   "checks": []
+  },
+  {
+   "paper": "2205.01138",
+   "block": "b047",
+   "tex": "{2} \\text{PE}_{(pos, 2i)} = \\mathbf{p}_i = \\sin\\left(\\frac{pos}{10000^\\frac{2i}{d}}\\right),",
+   "label": "define",
+   "why": "",
+   "checks": []
+  },
+  {
+   "paper": "2205.01138",
+   "block": "b103",
+   "tex": "\\text{TDE}_{d,\\tau} x(t) = \\left( x_t, x_{t-1},\\cdots,x_{t-(d-1)\\tau} \\right)",
+   "label": "define",
+   "why": "",
+   "checks": []
+  },
+  {
+   "paper": "2106.06437",
+   "block": "b040",
+   "tex": "\\chi^2 = \\sum_{i=1}^m \\frac{(O_i - E_i)^2}{E_i}",
+   "label": "define",
+   "why": "",
+   "checks": []
+  },
+  {
+   "paper": "2106.06437",
+   "block": "b069",
+   "tex": "y =f(\\mathbf{x}) = \\beta_0 + \\sum_{i=1}^p \\beta_i x_i",
+   "label": "define",
+   "why": "",
+   "checks": []
+  },
+  {
+   "paper": "2106.06437",
+   "block": "b077",
+   "tex": "\\text{L}_2: \\quad \\sum_{i=1}^p \\beta_i^2 < t",
+   "label": "define",
+   "why": "",
+   "checks": []
+  },
+  {
+   "paper": "2508.07746",
+   "block": "b102",
+   "tex": "G_t^{\\lambda}(s) = \\frac{1-\\lambda}{1-\\lambda^{H-t}}\\sum_{n=1}^{H-t} \\lambda^{n-1} G_{t:t+n}(s),",
+   "label": "define",
+   "why": "",
+   "checks": []
+  },
+  {
+   "paper": "2508.07746",
+   "block": "b123",
+   "tex": "(\\xi^\\pi, \\theta^\\pi) =:\\arg\\min_{\\xi \\in (\\mathbb{R}^d)^H, \\, \\theta \\in (\\mathbb{R}^d)^H} \\sum_{a \\in \\mathcal{A}} \\pi_1(a \\mid s_1) \\langle \\phi_1(s_1, a), \\theta_1 \\rangle",
+   "label": "define",
+   "why": "",
+   "checks": []
+  },
+  {
+   "paper": "2508.07746",
+   "block": "b141",
+   "tex": "\\min_{i \\in \\{1,2\\}} \\hat{q}_{\\theta_i}(s,a) = \\frac{\\hat{q}_{\\theta_1}(s,a)+\\hat{q}_{\\theta_2}(s,a)}{2} -\\frac{|\\hat{q}_{\\theta_1}(s,a)-\\hat{q}_{\\theta_2}(s,a)|}{2},",
+   "label": "full",
+   "why": "",
+   "checks": [
+    {
+     "step": "min(a,b) | (a+b)/2-abs(a-b)/2 | rewrite | a b",
+     "status": "numerically_checked",
+     "note": "Agreed at 50 random points."
+    }
+   ]
+  },
+  {
+   "paper": "2506.16486",
+   "block": "b102",
+   "tex": "Y(d) = \\eta_0 + \\eta_1 d",
+   "label": "define",
+   "why": "",
+   "checks": []
+  },
+  {
+   "paper": "2506.16486",
+   "block": "b300",
+   "tex": "\\partial_{\\eta} \\alpha(\\eta^o) = -\\left[\\partial_{\\alpha} M(\\alpha,\\eta^o)\\right]^{-1} \\partial_{\\eta} M(\\alpha,\\eta^o).",
+   "label": "outside",
+   "why": "general functions",
+   "checks": []
+  },
+  {
+   "paper": "2506.16486",
+   "block": "b306",
+   "tex": "\\tilde{Y}(\\eta) = Y - \\eta_1^\\top W, \\qquad \\tilde{D}(\\eta) = D - \\eta_2^\\top W.",
+   "label": "define",
+   "why": "",
+   "checks": []
+  },
+  {
+   "paper": "2101.00650",
+   "block": "b105",
+   "tex": "\\begin{array}{ll} p_{\\theta^\\star}(z) = \\frac 1 {\\sqrt{2\\pi}} \\exp( - \\frac {z^2} 2) \\\\ p_{\\theta^\\star}(x|z) = \\frac 1 {2 \\pi} \\exp(-\\frac {(x_1 - z)^2 + (x_2 -2z)^2} 2) \\\\ p_{\\theta^\\star}(x) = \\frac { 1}{ 2\\pi \\sqrt 6} \\exp( -\\frac 1 2 ( \\frac 5 6 x_1^2 + \\frac 1 3 x_2^2 - \\frac 2 3 x_1 x_2) ) \\s",
+   "label": "outside",
+   "why": "integrals to infinity",
+   "checks": []
+  },
+  {
+   "paper": "2101.00650",
+   "block": "b110",
+   "tex": "\\begin{array}{ll} \\mathcal L(\\mathbf \\theta, \\mathbf \\phi, \\mathbf x ) = - [ - \\log \\frac 1 {\\sqrt{6}} - \\frac 1 2 + \\frac { \\frac 1 6 + \\mu^2(x,\\phi)} 2] \\\\ \\quad +\\mathbb E_{z \\sim \\mathcal N(\\mu(x,\\phi), \\frac 1 6 ) } [- \\log (2\\pi ) - \\frac {(x_1 - \\mu_1(z,\\theta))^2} {2 } - \\frac {(x_2 - \\mu_2(",
+   "label": "part",
+   "why": "the expectation, which is the same on both sides",
+   "checks": [
+    {
+     "step": "-(-log(1/sqrt(6))-1/2+(1/6+m**2)/2)-log(2*pi) | -log(2*sqrt(6)*pi)+5/12-m**2/2 | rewrite | m",
+     "status": "verified",
+     "note": "Proved wherever both sides are defined."
+    }
+   ]
+  },
+  {
+   "paper": "2101.00650",
+   "block": "b170",
+   "tex": "\\begin{array}{ll} D_{KL}( \\text{log normal}(\\mu_1, \\sigma_1^2) || \\text{log normal}(\\mu_2, \\sigma_2^2) ) = \\int_{y=0}^{\\infty} p_1(y) \\log \\frac{p_1(y)} {p_2(y)} dy\\\\ = \\int_{x=-\\infty}^{\\infty} p_1(e^x) e^x\\log \\frac{p_1(e^x)e^x} {p_2(e^x)e^x} dx\\\\ = D_{KL}(\\mathcal N(m_1, \\sigma_1^2) || \\mathcal N",
+   "label": "outside",
+   "why": "integrals to infinity",
+   "checks": []
+  }
+ ]
+}

@@ -1,0 +1,30 @@
+{
+  "name": "read-animate",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "test": "vitest run src",
+    "e2e": "playwright test",
+    "types": "uv run --project ../backend --directory ../backend python -m app.export_schema > schema.tmp.json && json2ts -i schema.tmp.json -o src/types.gen.ts --additionalProperties=false"
+  },
+  "dependencies": {
+    "@fontsource/atkinson-hyperlegible": "^6.0.0",
+    "@fontsource/stix-two-text": "^6.0.1",
+    "katex": "^0.19.4",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.66.1",
+    "@types/katex": "^0.16.8",
+    "@types/react": "^19.3.4",
+    "@types/react-dom": "^19.3.0",
+    "@vitejs/plugin-react": "^6.4.0",
+    "json-schema-to-typescript": "^17.0.2",
+    "typescript": "^7.1.2",
+    "vite": "^8.4.6",
+    "vitest": "^5.1.2"
+  }
+}

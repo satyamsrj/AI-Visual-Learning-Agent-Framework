@@ -1,0 +1,32 @@
+# Secrets
+.env
+.env.*
+!.env.example
+
+# Python
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Node
+node_modules/
+dist/
+frontend/test-results/
+frontend/playwright-report/
+frontend/schema.tmp.json
+
+# Local data
+*.sqlite
+*.sqlite-*
+research_cache/
+
+# Rendered videos (version 2)
+media/
+
+# Editors and system
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+*.log

@@ -1,0 +1,381 @@
+{
+ "total": {
+  "importer_version": "02df09533954",
+  "papers": 20,
+  "imported": 20,
+  "source_equations": 1853,
+  "source_rows": 2472,
+  "papers_with_lost_sections": 2,
+  "equation_rows": 2560,
+  "drawn": 2314
+ },
+ "papers": [
+  {
+   "id": "2407.04117",
+   "title": "Predictive Coding Networks and Inference Learning: Tutorial and Survey",
+   "licence": "http://creativecommons.org/licenses/by/4.0/",
+   "source_equations": 91,
+   "source_rows": 139,
+   "lost_sections": [
+    "Couldn't read the section 'Introduction'. Pandoc couldn't read it: Error at \"source\" (line 14, column 352): unexpected < This is exemplified by the rising popularity of the predictive coding (PC, also known as predictive processing) framework in computational neurosc"
+   ],
+   "ok": true,
+   "blocks": 446,
+   "equation_rows": 139,
+   "seconds": 0.9,
+   "drawn": 134,
+   "draw_errors": [
+    "KaTeX parse error: Undefined control sequence: \\Tr at position 111: …1) +\\frac{1}{2}\\̲T̲r̲[H^0\\widetilde{…",
+    "KaTeX parse error: Undefined control sequence: \\Tr at position 76: …rac{1}{2}\\Big( \\̲T̲r̲[({H}^{{\\ell,\\e…",
+    "KaTeX parse error: Undefined control sequence: \\pdv at position 1: \\̲p̲d̲v̲{\\mathcal{F}}{\\…",
+    "KaTeX parse error: Undefined control sequence: \\pdv at position 28: …}^\\ell =-\\alpha\\̲p̲d̲v̲{\\mathcal{L}}{\\…",
+    "KaTeX parse error: Undefined control sequence: \\pdv at position 28: …}^\\ell =-\\alpha\\̲p̲d̲v̲{{E}}{\\bm{w}^\\e…"
+   ]
+  },
+  {
+   "id": "2105.02180",
+   "title": "A unifying tutorial on Approximate Message Passing",
+   "licence": "http://creativecommons.org/licenses/by/4.0/",
+   "source_equations": 336,
+   "source_rows": 461,
+   "lost_sections": [],
+   "ok": true,
+   "blocks": 1642,
+   "equation_rows": 468,
+   "seconds": 0.6,
+   "drawn": 446,
+   "draw_errors": [
+    "KaTeX parse error: Undefined control sequence: \\scalebox at position 111: …isebox{-0.7pt}{\\̲s̲c̲a̲l̲e̲b̲o̲x̲{0.7}[0.35]{$\\p…",
+    "KaTeX parse error: Undefined control sequence: \\scalebox at position 113: …isebox{-0.7pt}{\\̲s̲c̲a̲l̲e̲b̲o̲x̲{0.7}[0.35]{$\\p…",
+    "KaTeX parse error: Undefined control sequence: \\scalebox at position 115: …isebox{-0.7pt}{\\̲s̲c̲a̲l̲e̲b̲o̲x̲{0.7}[0.35]{$\\p…",
+    "KaTeX parse error: Undefined control sequence: \\scalebox at position 116: …isebox{-0.7pt}{\\̲s̲c̲a̲l̲e̲b̲o̲x̲{0.7}[0.35]{$\\p…",
+    "KaTeX parse error: Undefined control sequence: \\scalebox at position 137: …isebox{-0.7pt}{\\̲s̲c̲a̲l̲e̲b̲o̲x̲{0.7}[0.35]{$\\p…",
+    "KaTeX parse error: Undefined control sequence: \\scalebox at position 142: …isebox{-0.7pt}{\\̲s̲c̲a̲l̲e̲b̲o̲x̲{0.7}[0.35]{$\\p…",
+    "KaTeX parse error: Undefined control sequence: \\scalebox at position 144: …isebox{-0.7pt}{\\̲s̲c̲a̲l̲e̲b̲o̲x̲{0.7}[0.35]{$\\p…",
+    "KaTeX parse error: Undefined control sequence: \\scalebox at position 180: …isebox{-0.7pt}{\\̲s̲c̲a̲l̲e̲b̲o̲x̲{0.7}[0.35]{$\\p…"
+   ]
+  },
+  {
+   "id": "2607.23557",
+   "title": "An Unofficial FastLAS Tutorial: A Programmer&#39;s Guide",
+   "licence": "http://creativecommons.org/licenses/by/4.0/",
+   "source_equations": 2,
+   "source_rows": 2,
+   "lost_sections": [
+    "Couldn't read the section 'FastLAS at a glance'. Pandoc couldn't read it: Error at \"source\" (line 190, column 2): unexpected end of input ^",
+    "Couldn't read the section '.las'. Pandoc couldn't read it: Error at \"source\" (line 477, column 2): unexpected end of input ^",
+    "Couldn't read the section 'Case studies'. Pandoc couldn't read it: Error at \"source\" (line 141, column 2): unexpected end of input ^",
+    "Couldn't read the section 'Running FastLAS and reading its output'. Pandoc couldn't read it: Error at \"source\" (line 90, column 2): unexpected end of input ^",
+    "Couldn't read the section 'Quick reference'. Pandoc couldn't read it: Error at \"source\" (line 44, column 2): unexpected end of input ^"
+   ],
+   "ok": true,
+   "blocks": 255,
+   "equation_rows": 0,
+   "seconds": 1.0,
+   "drawn": 0,
+   "draw_errors": []
+  },
+  {
+   "id": "2512.20685",
+   "title": "Diffusion Models in Simulation-Based Inference: A Tutorial Review",
+   "licence": "http://creativecommons.org/licenses/by/4.0/",
+   "source_equations": 96,
+   "source_rows": 112,
+   "lost_sections": [],
+   "ok": true,
+   "blocks": 569,
+   "equation_rows": 112,
+   "seconds": 0.5,
+   "drawn": 107,
+   "draw_errors": [
+    "KaTeX parse error: Undefined control sequence: \\mathds at position 34: …\\sum_{s=1}^{S} \\̲m̲a̲t̲h̲d̲s̲{1} \\left[ d_r^…",
+    "KaTeX parse error: Undefined control sequence: \\mathds at position 47: …\\sum_{r=1}^{R} \\̲m̲a̲t̲h̲d̲s̲{1} \\bigl( \\bol…",
+    "KaTeX parse error: Unexpected end of input in a macro argument, expected '}' at position 114: …1,\\dots,S}(\\hat\\̲b̲o̲l̲d̲s̲y̲m̲b̲o̲l̲{\\theta}_{r,s,j…",
+    "KaTeX parse error: Unexpected end of input in a macro argument, expected '}' at position 5: \\hat\\̲b̲o̲l̲d̲s̲y̲m̲b̲o̲l̲{\\psi}_i = \\bet…",
+    "KaTeX parse error: Unexpected end of input in a macro argument, expected '}' at position 67: …s,s'=1}^Sk(\\hat\\̲b̲o̲l̲d̲s̲y̲m̲b̲o̲l̲{\\theta}_{r,s},…"
+   ]
+  },
+  {
+   "id": "2207.02296",
+   "title": "A Tutorial on the Spectral Theory of Markov Chains",
+   "licence": "http://creativecommons.org/licenses/by/4.0/",
+   "source_equations": 96,
+   "source_rows": 182,
+   "lost_sections": [],
+   "ok": true,
+   "blocks": 585,
+   "equation_rows": 181,
+   "seconds": 0.6,
+   "drawn": 43,
+   "draw_errors": [
+    "KaTeX parse error: Undefined control sequence: \\ref at position 11: \\overset{(\\̲r̲e̲f̲{eq: SDip})} {=…",
+    "KaTeX parse error: Undefined control sequence: \\ref at position 11: \\overset{(\\̲r̲e̲f̲{eq:DB})} {=}\\s…",
+    "KaTeX parse error: Undefined control sequence: \\ref at position 11: \\overset{(\\̲r̲e̲f̲{eq:Kmat-P})}{=…",
+    "KaTeX parse error: Undefined control sequence: \\ref at position 11: \\overset{(\\̲r̲e̲f̲{eq:Kmat-W})}{=…",
+    "KaTeX parse error: Undefined control sequence: \\ref at position 11: \\overset{(\\̲r̲e̲f̲{eq:ProbeigSum}…",
+    "KaTeX parse error: Undefined control sequence: \\ref at position 11: \\overset{(\\̲r̲e̲f̲{eq:RWmat})} {=…",
+    "KaTeX parse error: Undefined control sequence: \\ref at position 35: …_{ij}\\overset{(\\̲r̲e̲f̲{eq:RWmat})}{=}…",
+    "KaTeX parse error: Undefined control sequence: \\texorpdfstring at position 10: =\\sum_j (\\̲t̲e̲x̲o̲r̲p̲d̲f̲s̲t̲r̲i̲n̲g̲{\\bm{P}}{P}^k)_…"
+   ]
+  },
+  {
+   "id": "2403.18103",
+   "title": "Tutorial on Diffusion Models for Imaging and Vision",
+   "licence": "http://creativecommons.org/licenses/by/4.0/",
+   "source_equations": 429,
+   "source_rows": 599,
+   "lost_sections": [],
+   "ok": true,
+   "blocks": 1494,
+   "equation_rows": 683,
+   "seconds": 0.9,
+   "drawn": 677,
+   "draw_errors": [
+    "KaTeX parse error: Undefined control sequence: \\eqref at position 147: …rple}{(use Eqn \\̲e̲q̲r̲e̲f̲{eq: VAE change…",
+    "KaTeX parse error: Undefined control sequence: \\eqref at position 272: …{(\\text{By Eqn \\̲e̲q̲r̲e̲f̲{eq: ELBO VDM s…",
+    "KaTeX parse error: Undefined control sequence: \\eqref at position 416: …\\text{from Eqn \\̲e̲q̲r̲e̲f̲{eq: ELBO secon…",
+    "KaTeX parse error: Undefined control sequence: \\eqref at position 468: …ayes rule, Eqn \\̲e̲q̲r̲e̲f̲{eq: diffusion …",
+    "KaTeX parse error: Undefined control sequence: \\eqref at position 93: …uad (\\text{Eqn \\̲e̲q̲r̲e̲f̲{eq: GD ODE mai…",
+    "KaTeX parse error: Unexpected character: '\\' at position 251: …bf{x}_t)}}\\|^2.\\̲"
+   ]
+  },
+  {
+   "id": "2402.01778",
+   "title": "Introduction to speech recognition",
+   "licence": "http://creativecommons.org/licenses/by/4.0/",
+   "source_equations": 4,
+   "source_rows": 4,
+   "lost_sections": [],
+   "ok": true,
+   "blocks": 0,
+   "equation_rows": 0,
+   "seconds": 0.7,
+   "drawn": 0,
+   "draw_errors": []
+  },
+  {
+   "id": "2006.12024",
+   "title": "Bayesian Neural Networks: An Introduction and Survey",
+   "licence": "http://creativecommons.org/licenses/by/4.0/",
+   "source_equations": 52,
+   "source_rows": 75,
+   "lost_sections": [],
+   "ok": true,
+   "blocks": 238,
+   "equation_rows": 75,
+   "seconds": 0.3,
+   "drawn": 75,
+   "draw_errors": []
+  },
+  {
+   "id": "2201.00272",
+   "title": "Thinking inside the box: A tutorial on grey-box Bayesian optimization",
+   "licence": "http://creativecommons.org/licenses/by/4.0/",
+   "source_equations": 13,
+   "source_rows": 14,
+   "lost_sections": [],
+   "ok": true,
+   "blocks": 129,
+   "equation_rows": 14,
+   "seconds": 0.2,
+   "drawn": 14,
+   "draw_errors": []
+  },
+  {
+   "id": "2404.19719",
+   "title": "The lazy (NTK) and rich ($μ$P) regimes: a gentle tutorial",
+   "licence": "http://creativecommons.org/licenses/by/4.0/",
+   "source_equations": 43,
+   "source_rows": 53,
+   "lost_sections": [],
+   "ok": true,
+   "blocks": 185,
+   "equation_rows": 53,
+   "seconds": 0.4,
+   "drawn": 13,
+   "draw_errors": [
+    "KaTeX parse error: Undefined control sequence: \\abs at position 1: \\̲a̲b̲s̲{\\pdv{f}{{\\bm{W…",
+    "KaTeX parse error: Undefined control sequence: \\label at position 1: \\̲l̲a̲b̲e̲l̲[criterion]{cri…",
+    "KaTeX parse error: Undefined control sequence: \\norm at position 10: \\sim 1 + \\̲n̲o̲r̲m̲{\\Delta{\\bm{h}}…",
+    "KaTeX parse error: Undefined control sequence: \\norm at position 120: …ta}}\\sim \\frac{\\̲n̲o̲r̲m̲{\\Delta {\\bm{h}…",
+    "KaTeX parse error: Undefined control sequence: \\norm at position 19: …ell \\sim \\frac{\\̲n̲o̲r̲m̲{\\Delta{\\bm{h}}…",
+    "KaTeX parse error: Undefined control sequence: \\norm at position 1: \\̲n̲o̲r̲m̲{\\Delta {\\bm{h}…",
+    "KaTeX parse error: Undefined control sequence: \\norm at position 1: \\̲n̲o̲r̲m̲{\\Delta{\\bm{h}}…",
+    "KaTeX parse error: Undefined control sequence: \\norm at position 1: \\̲n̲o̲r̲m̲{\\nabla_{\\bm{\\t…"
+   ]
+  },
+  {
+   "id": "2304.02595",
+   "title": "Bayesian neural networks via MCMC: a Python-based tutorial",
+   "licence": "http://creativecommons.org/licenses/by/4.0/",
+   "source_equations": 46,
+   "source_rows": 58,
+   "lost_sections": [],
+   "ok": true,
+   "blocks": 222,
+   "equation_rows": 58,
+   "seconds": 2.9,
+   "drawn": 58,
+   "draw_errors": []
+  },
+  {
+   "id": "1711.08421",
+   "title": "Relief-Based Feature Selection: Introduction and Review",
+   "licence": "http://creativecommons.org/licenses/by/4.0/",
+   "source_equations": 4,
+   "source_rows": 4,
+   "lost_sections": [],
+   "ok": true,
+   "blocks": 106,
+   "equation_rows": 4,
+   "seconds": 0.2,
+   "drawn": 4,
+   "draw_errors": []
+  },
+  {
+   "id": "2006.04938",
+   "title": "Balancing a CartPole System with Reinforcement Learning -- A Tutorial",
+   "licence": "http://creativecommons.org/publicdomain/zero/1.0/",
+   "source_equations": 11,
+   "source_rows": 12,
+   "lost_sections": [],
+   "ok": true,
+   "blocks": 66,
+   "equation_rows": 12,
+   "seconds": 0.4,
+   "drawn": 12,
+   "draw_errors": []
+  },
+  {
+   "id": "2608.31045",
+   "title": "Rotational Equivariance in Machine Learning: A Comprehensive Tutorial",
+   "licence": "http://creativecommons.org/licenses/by/4.0/",
+   "source_equations": 89,
+   "source_rows": 112,
+   "lost_sections": [],
+   "ok": true,
+   "blocks": 331,
+   "equation_rows": 112,
+   "seconds": 0.2,
+   "drawn": 112,
+   "draw_errors": []
+  },
+  {
+   "id": "2409.02901",
+   "title": "Topological Methods in Machine Learning: A Tutorial for Practitioners",
+   "licence": "http://creativecommons.org/licenses/by/4.0/",
+   "source_equations": 7,
+   "source_rows": 7,
+   "lost_sections": [],
+   "ok": true,
+   "blocks": 385,
+   "equation_rows": 7,
+   "seconds": 0.7,
+   "drawn": 6,
+   "draw_errors": [
+    "KaTeX parse error: No such environment: tikzcd at position 7: \\begin{̲t̲i̲k̲z̲c̲d̲}̲ \\cdots \\arrow[…"
+   ]
+  },
+  {
+   "id": "2609.31787",
+   "title": "Optimal transport meets speech: a tutorial review",
+   "licence": "http://creativecommons.org/licenses/by/4.0/",
+   "source_equations": 121,
+   "source_rows": 122,
+   "lost_sections": [],
+   "ok": true,
+   "blocks": 630,
+   "equation_rows": 122,
+   "seconds": 0.3,
+   "drawn": 118,
+   "draw_errors": [
+    "KaTeX parse error: Undefined control sequence: \\hfill at position 73: …athcal{U}(0,T) \\̲h̲f̲i̲l̲l̲ ̲\\atop {\\scripts…",
+    "KaTeX parse error: Undefined control sequence: \\raise at position 27: …frac{{\\left| {{\\̲r̲a̲i̲s̲e̲0.5ex\\hbox{$\\sc…",
+    "KaTeX parse error: Undefined control sequence: \\vspace at position 141: …}_j } \\right). \\̲v̲s̲p̲a̲c̲e̲{-1mm}",
+    "KaTeX parse error: Undefined control sequence: \\vspace at position 237: …\\\\ \\end{array} \\̲v̲s̲p̲a̲c̲e̲{-1mm}"
+   ]
+  },
+  {
+   "id": "2511.11746",
+   "title": "Diffusion Models: A Mathematical Introduction",
+   "licence": "http://creativecommons.org/licenses/by/4.0/",
+   "source_equations": 210,
+   "source_rows": 240,
+   "lost_sections": [],
+   "ok": true,
+   "blocks": 641,
+   "equation_rows": 240,
+   "seconds": 0.2,
+   "drawn": 229,
+   "draw_errors": [
+    "KaTeX parse error: No such environment: tikzpicture at position 7: \\begin{̲t̲i̲k̲z̲p̲i̲c̲t̲u̲r̲e̲}̲[overlay] \\node…",
+    "KaTeX parse error: Undefined control sequence: \\mathcolor at position 1: \\̲m̲a̲t̲h̲c̲o̲l̲o̲r̲{blue}{\\mu_\\the…",
+    "KaTeX parse error: Undefined control sequence: \\mathcolor at position 20: …hrm{KL}\\!\\Big\\{\\̲m̲a̲t̲h̲c̲o̲l̲o̲r̲{purple}{q(\\mat…",
+    "KaTeX parse error: Undefined control sequence: \\mathcolor at position 217: …hrm{KL}\\!\\Big\\{\\̲m̲a̲t̲h̲c̲o̲l̲o̲r̲{purple}{q(\\mat…",
+    "KaTeX parse error: Undefined control sequence: \\mathcolor at position 263: …}^T \\log \\frac{\\̲m̲a̲t̲h̲c̲o̲l̲o̲r̲{red}{q(\\mathbf…",
+    "KaTeX parse error: Undefined control sequence: \\mathcolor at position 279: …athbf{x}_{1})~ \\̲m̲a̲t̲h̲c̲o̲l̲o̲r̲{blue}{q(\\mathb…",
+    "KaTeX parse error: Undefined control sequence: \\mathcolor at position 289: …thbf{x}_{t-1}, \\̲m̲a̲t̲h̲c̲o̲l̲o̲r̲{red}{\\mathbf{x…",
+    "KaTeX parse error: Undefined control sequence: \\mathcolor at position 65: …_{t-1})}\\left\\|\\̲m̲a̲t̲h̲c̲o̲l̲o̲r̲{purple}{\\frac{…"
+   ]
+  },
+  {
+   "id": "2207.04354",
+   "title": "An Introduction to Lifelong Supervised Learning",
+   "licence": "http://creativecommons.org/licenses/by/4.0/",
+   "source_equations": 106,
+   "source_rows": 135,
+   "lost_sections": [],
+   "ok": true,
+   "blocks": 685,
+   "equation_rows": 136,
+   "seconds": 0.6,
+   "drawn": 132,
+   "draw_errors": [
+    "KaTeX parse error: Undefined control sequence: \\eqref at position 187: … \\text{ in Eq. \\̲e̲q̲r̲e̲f̲{regularize}}} …",
+    "KaTeX parse error: Unexpected character: '\\' at position 123: …\\theta), y)\\,. \\̲",
+    "KaTeX parse error: Unexpected character: '\\' at position 165: …\\forall k < t. \\̲",
+    "KaTeX parse error: Unexpected character: '\\' at position 202: …thcal{M}_k \\,. \\̲"
+   ]
+  },
+  {
+   "id": "2103.00564",
+   "title": "An Introduction to Johnson-Lindenstrauss Transforms",
+   "licence": "http://creativecommons.org/licenses/by/4.0/",
+   "source_equations": 39,
+   "source_rows": 54,
+   "lost_sections": [],
+   "ok": true,
+   "blocks": 193,
+   "equation_rows": 57,
+   "seconds": 0.3,
+   "drawn": 55,
+   "draw_errors": [
+    "KaTeX parse error: Got function '\\Big' with no arguments as argument to '\\mathopen' at position 114: …iggl| \\mathopen\\̲B̲i̲g̲\\langle f\\bigl(…",
+    "KaTeX parse error: Got function '\\big' with no arguments as argument to '\\mathopen' at position 90: …in X} \\mathopen\\̲b̲i̲g̲\\langle x , \\su…"
+   ]
+  },
+  {
+   "id": "2505.10344",
+   "title": "An Introduction to Discrete Variational Autoencoders",
+   "licence": "http://creativecommons.org/licenses/by/4.0/",
+   "source_equations": 58,
+   "source_rows": 87,
+   "lost_sections": [],
+   "ok": true,
+   "blocks": 184,
+   "equation_rows": 87,
+   "seconds": 0.2,
+   "drawn": 79,
+   "draw_errors": [
+    "KaTeX parse error: Undefined control sequence: \\Cref at position 147: …t) - D\\log K}_{\\̲C̲r̲e̲f̲{eqn:discreteKL…",
+    "KaTeX parse error: Undefined control sequence: \\Cref at position 189: … \\mathbf{x})}_{\\̲C̲r̲e̲f̲{eqn:discreteth…",
+    "KaTeX parse error: Undefined control sequence: \\Cref at position 196: …\\mathbf{x}))}_{\\̲C̲r̲e̲f̲{eqn:discreteKL…",
+    "KaTeX parse error: Undefined control sequence: \\marginnote at position 106: …}(\\mathbf{x})) \\̲m̲a̲r̲g̲i̲n̲n̲o̲t̲e̲{\\small \\textco…",
+    "KaTeX parse error: Undefined control sequence: \\marginnote at position 119: …), \\mathbf{x}) \\̲m̲a̲r̲g̲i̲n̲n̲o̲t̲e̲{\\small \\textco…",
+    "KaTeX parse error: Undefined control sequence: \\marginnote at position 240: …right]\\right]. \\̲m̲a̲r̲g̲i̲n̲n̲o̲t̲e̲{\\small \\textco…",
+    "KaTeX parse error: Undefined control sequence: \\marginnote at position 342: …f{z}) \\right]. \\̲m̲a̲r̲g̲i̲n̲n̲o̲t̲e̲{\\small \\textco…",
+    "KaTeX parse error: Undefined control sequence: \\marginnote at position 351: …(d)} \\right) . \\̲m̲a̲r̲g̲i̲n̲n̲o̲t̲e̲{\\small \\textco…"
+   ]
+  }
+ ]
+}

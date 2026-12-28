@@ -1,0 +1,144 @@
+{
+ "lines": 2560,
+ "failed": 246,
+ "kinds": [
+  [
+   "Undefined control sequence: \\texorpdfstring",
+   131
+  ],
+  [
+   "Undefined control sequence: \\scalebox",
+   22
+  ],
+  [
+   "Undefined control sequence: \\norm",
+   22
+  ],
+  [
+   "Undefined control sequence: \\pdv",
+   17
+  ],
+  [
+   "Undefined control sequence: \\mathcolor",
+   9
+  ],
+  [
+   "Undefined control sequence: \\ref",
+   7
+  ],
+  [
+   "Undefined control sequence: \\eqref",
+   6
+  ],
+  [
+   "Undefined control sequence: \\marginnote",
+   5
+  ],
+  [
+   "Unexpected character: '\\'",
+   4
+  ],
+  [
+   "Unexpected end of input in a macro argument, expected '}'",
+   3
+  ],
+  [
+   "Undefined control sequence: \\label",
+   3
+  ],
+  [
+   "Undefined control sequence: \\Cref",
+   3
+  ],
+  [
+   "Undefined control sequence: \\Tr",
+   2
+  ],
+  [
+   "Undefined control sequence: \\mathds",
+   2
+  ],
+  [
+   "Undefined control sequence: \\vspace",
+   2
+  ],
+  [
+   "No such environment: tikzpicture",
+   2
+  ],
+  [
+   "Undefined control sequence: \\abs",
+   1
+  ],
+  [
+   "No such environment: tikzcd",
+   1
+  ],
+  [
+   "Undefined control sequence: \\hfill",
+   1
+  ],
+  [
+   "Undefined control sequence: \\raise",
+   1
+  ],
+  [
+   "Got function '\\Big' with no arguments as argument to '\\mathopen'",
+   1
+  ],
+  [
+   "Got function '\\big' with no arguments as argument to '\\mathopen'",
+   1
+  ]
+ ],
+ "papers": [
+  [
+   "2207.02296",
+   138
+  ],
+  [
+   "2404.19719",
+   40
+  ],
+  [
+   "2105.02180",
+   22
+  ],
+  [
+   "2511.11746",
+   11
+  ],
+  [
+   "2505.10344",
+   8
+  ],
+  [
+   "2403.18103",
+   6
+  ],
+  [
+   "2407.04117",
+   5
+  ],
+  [
+   "2512.20685",
+   5
+  ],
+  [
+   "2609.31787",
+   4
+  ],
+  [
+   "2207.04354",
+   4
+  ],
+  [
+   "2103.00564",
+   2
+  ],
+  [
+   "2409.02901",
+   1
+  ]
+ ]
+}

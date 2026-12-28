@@ -1,0 +1,11 @@
+{
+ "\\ensuremath": "{#1}",
+ "\\mbox": "\\text{#1}",
+ "\\Tilde": "\\tilde{#1}",
+ "\\Hat": "\\hat{#1}",
+ "\\Bar": "\\bar{#1}",
+ "\\normalcolor": "",
+ "\\boldmath": "",
+ "\\xspace": "",
+ "\\mathbbm": "\\mathbb{#1}"
+}

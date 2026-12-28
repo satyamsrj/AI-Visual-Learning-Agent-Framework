@@ -1,0 +1,267 @@
+{
+ "total": {
+  "papers": 20,
+  "imported": 15,
+  "source_equations": 726,
+  "equation_rows": 953,
+  "drawn": 861
+ },
+ "papers": [
+  {
+   "id": "2304.00803",
+   "title": "A Tutorial Introduction to Reinforcement Learning",
+   "licence": "http://creativecommons.org/licenses/by/4.0/",
+   "source_equations": 2,
+   "ok": false,
+   "error": "ImportError_: Pandoc couldn't read this file: \r\nError at \"source\" (line 3106, column 16):\r\nunexpected end of input\r\nexpecting \\end{tikzpicture}\r\n\\end{document}\r\n               ^\r\n",
+   "seconds": 1.0
+  },
+  {
+   "id": "2410.07066",
+   "title": "A Gentle Introduction and Tutorial on Deep Generative Models in Transportation Research",
+   "licence": "http://creativecommons.org/licenses/by/4.0/",
+   "source_equations": 111,
+   "ok": false,
+   "error": "ImportError_: Pandoc couldn't read this file: \r\nError at \"source\" (line 1426, column 52):\r\nunexpected #1\r\n\\newcolumntype{C}[1]{>{\\centering\\arraybackslash}p{#1}}\r\n                                                   ^\r\n",
+   "seconds": 0.6
+  },
+  {
+   "id": "2310.06251",
+   "title": "Deep Learning: A Tutorial",
+   "licence": "http://creativecommons.org/licenses/by/4.0/",
+   "source_equations": 26,
+   "ok": true,
+   "blocks": 174,
+   "equation_rows": 30,
+   "seconds": 0.2,
+   "drawn": 30,
+   "draw_errors": []
+  },
+  {
+   "id": "2408.04149",
+   "title": "A tutorial on the dynamic Laplacian",
+   "licence": "http://creativecommons.org/licenses/by-sa/4.0/",
+   "source_equations": 28,
+   "ok": true,
+   "blocks": 177,
+   "equation_rows": 27,
+   "seconds": 0.3,
+   "drawn": 23,
+   "draw_errors": [
+    "KaTeX parse error: Undefined control sequence: \\mbox at position 95: … f_1,\\ldots,f_n\\̲m̲b̲o̲x̲{ are orthonorm…",
+    "KaTeX parse error: Undefined control sequence: \\mbox at position 61: …ts,A_n\\subset M\\̲m̲b̲o̲x̲{ are disjoint}…",
+    "KaTeX parse error: Undefined control sequence: \\mbox at position 62: …ts,A_n\\subset M\\̲m̲b̲o̲x̲{ are disjoint}…",
+    "KaTeX parse error: Undefined control sequence: \\mbox at position 66: …\\tilde{f}\\ dV_e\\̲m̲b̲o̲x̲{ for all test …"
+   ]
+  },
+  {
+   "id": "2202.00665",
+   "title": "Tutorial on amortized optimization",
+   "licence": "http://creativecommons.org/licenses/by/4.0/",
+   "source_equations": 98,
+   "ok": true,
+   "blocks": 589,
+   "equation_rows": 108,
+   "seconds": 0.5,
+   "drawn": 101,
+   "draw_errors": [
+    "KaTeX parse error: Undefined control sequence: \\ensuremath at position 152: …z; \\varphi)] - \\̲e̲n̲s̲u̲r̲e̲m̲a̲t̲h̲{{\\rm D}_{\\rm K…",
+    "KaTeX parse error: Undefined control sequence: \\ensuremath at position 141: … x)\\vcentcolon=\\̲e̲n̲s̲u̲r̲e̲m̲a̲t̲h̲{{\\rm D}_{\\rm K…",
+    "KaTeX parse error: Undefined control sequence: \\ensuremath at position 64: …n\\mathbb{R}^n} \\̲e̲n̲s̲u̲r̲e̲m̲a̲t̲h̲{{\\rm D}_{\\rm K…",
+    "KaTeX parse error: Undefined control sequence: \\ensuremath at position 1: \\̲e̲n̲s̲u̲r̲e̲m̲a̲t̲h̲{{\\rm D}_{\\rm K…",
+    "KaTeX parse error: Undefined control sequence: \\ensuremath at position 173: …}_{x\\sim p(x)} \\̲e̲n̲s̲u̲r̲e̲m̲a̲t̲h̲{{\\rm D}_{\\rm K…"
+   ]
+  },
+  {
+   "id": "2006.04916",
+   "title": "An Algorithmic Introduction to Clustering",
+   "licence": "http://creativecommons.org/licenses/by/4.0/",
+   "source_equations": 78,
+   "ok": true,
+   "blocks": 321,
+   "equation_rows": 100,
+   "seconds": 0.3,
+   "drawn": 96,
+   "draw_errors": [
+    "KaTeX parse error: Undefined control sequence: \\Tilde at position 7: \\max_{\\̲T̲i̲l̲d̲e̲{Z} \\in \\nu_{\\T…",
+    "KaTeX parse error: Undefined control sequence: \\Tilde at position 21: …rm{s.t.} \\quad \\̲T̲i̲l̲d̲e̲{Z}^T\\Tilde{Z} …",
+    "KaTeX parse error: Undefined control sequence: \\Tilde at position 1: \\̲T̲i̲l̲d̲e̲{Z} \\gets topEi…",
+    "KaTeX parse error: Undefined control sequence: \\Tilde at position 1: \\̲T̲i̲l̲d̲e̲{Z} \\gets EigOn…"
+   ]
+  },
+  {
+   "id": "2409.02668",
+   "title": "Introduction to Machine Learning",
+   "licence": "http://creativecommons.org/licenses/by/4.0/",
+   "source_equations": 0,
+   "ok": true,
+   "blocks": 0,
+   "equation_rows": 0,
+   "seconds": 1.7,
+   "drawn": 0,
+   "draw_errors": []
+  },
+  {
+   "id": "2301.08028",
+   "title": "A Tutorial on Meta-Reinforcement Learning",
+   "licence": "http://creativecommons.org/licenses/by/4.0/",
+   "source_equations": 36,
+   "ok": false,
+   "error": "ImportError_: Pandoc couldn't read this file: \r\nError at \"source\" (line 3255, column 1):\r\nunexpected \\end\r\n\\end{document}\r\n^\r\n",
+   "seconds": 0.3
+  },
+  {
+   "id": "2103.01327",
+   "title": "A practical tutorial on Variational Bayes",
+   "licence": "http://creativecommons.org/licenses/by/4.0/",
+   "source_equations": 52,
+   "ok": true,
+   "blocks": 477,
+   "equation_rows": 159,
+   "seconds": 0.2,
+   "drawn": 158,
+   "draw_errors": [
+    "KaTeX parse error: Undefined control sequence: \\mbox at position 18: …nderset{\\beta}{\\̲m̲b̲o̲x̲{min}} ~\\Big\\{(…"
+   ]
+  },
+  {
+   "id": "2201.03898",
+   "title": "An Introduction to Autoencoders",
+   "licence": "http://creativecommons.org/licenses/by/4.0/",
+   "source_equations": 24,
+   "ok": true,
+   "blocks": 157,
+   "equation_rows": 24,
+   "seconds": 0.2,
+   "drawn": 24,
+   "draw_errors": []
+  },
+  {
+   "id": "2304.10557",
+   "title": "An Introduction to Transformers",
+   "licence": "http://creativecommons.org/licenses/by/4.0/",
+   "source_equations": 15,
+   "ok": true,
+   "blocks": 83,
+   "equation_rows": 15,
+   "seconds": 0.1,
+   "drawn": 15,
+   "draw_errors": []
+  },
+  {
+   "id": "2105.04240",
+   "title": "A rigorous introduction to linear models",
+   "licence": "http://creativecommons.org/licenses/by/4.0/",
+   "source_equations": 1440,
+   "ok": false,
+   "error": "ImportError_: Pandoc couldn't read this file: \r\nError at \"source\" (line 2168, column 22):\r\nunexpected \\begin\r\n\\chapter*{\\centering \\begin{normalsize}Preface\\end{normalsize}}\r\n                     ^\r\n",
+   "seconds": 1.4
+  },
+  {
+   "id": "1810.13163",
+   "title": "A tutorial on MDL hypothesis testing for graph analysis",
+   "licence": "http://creativecommons.org/licenses/by/4.0/",
+   "source_equations": 3,
+   "ok": true,
+   "blocks": 58,
+   "equation_rows": 5,
+   "seconds": 0.1,
+   "drawn": 3,
+   "draw_errors": [
+    "KaTeX parse error: Undefined control sequence: \\mbox at position 70: …t] \\leq 2^{-k} \\̲m̲b̲o̲x̲{\\,.}",
+    "KaTeX parse error: Undefined control sequence: \\mbox at position 73: …orm}_{n(G)}(G) \\̲m̲b̲o̲x̲{\\,.}"
+   ]
+  },
+  {
+   "id": "2309.03873",
+   "title": "A Tutorial on the Non-Asymptotic Theory of System Identification",
+   "licence": "http://creativecommons.org/licenses/by/4.0/",
+   "source_equations": 277,
+   "ok": true,
+   "blocks": 913,
+   "equation_rows": 353,
+   "seconds": 0.6,
+   "drawn": 282,
+   "draw_errors": [
+    "KaTeX parse error: Undefined control sequence: \\ensuremath at position 39: …T V_t X_t^\\top \\̲e̲n̲s̲u̲r̲e̲m̲a̲t̲h̲{\\left( \\Sigma …",
+    "KaTeX parse error: Undefined control sequence: \\ensuremath at position 35: …T V_t X_t^\\top \\̲e̲n̲s̲u̲r̲e̲m̲a̲t̲h̲{\\left( \\Sigma …",
+    "KaTeX parse error: Undefined control sequence: \\ensuremath at position 28: …4 \\sigma^2 \\log\\̲e̲n̲s̲u̲r̲e̲m̲a̲t̲h̲{\\left( \\frac{\\…",
+    "KaTeX parse error: Undefined control sequence: \\ensuremath at position 11: \\mathbf{P}\\̲e̲n̲s̲u̲r̲e̲m̲a̲t̲h̲{\\left( \\lVert …",
+    "KaTeX parse error: Undefined control sequence: \\ensuremath at position 106: …op{\\mathrm{tr}}\\̲e̲n̲s̲u̲r̲e̲m̲a̲t̲h̲{\\left( P \\Lamb…"
+   ]
+  },
+  {
+   "id": "2504.17546",
+   "title": "An introduction to R package `mvs`",
+   "licence": "http://creativecommons.org/licenses/by/4.0/",
+   "source_equations": 0,
+   "ok": true,
+   "blocks": 148,
+   "equation_rows": 0,
+   "seconds": 0.2,
+   "drawn": 0,
+   "draw_errors": []
+  },
+  {
+   "id": "2205.01138",
+   "title": "Transformers in Time-series Analysis: A Tutorial",
+   "licence": "http://creativecommons.org/licenses/by/4.0/",
+   "source_equations": 11,
+   "ok": true,
+   "blocks": 175,
+   "equation_rows": 14,
+   "seconds": 0.2,
+   "drawn": 11,
+   "draw_errors": [
+    "KaTeX parse error: Undefined control sequence: \\normalcolor at position 27: …ange}\\mathbf{q}\\̲n̲o̲r̲m̲a̲l̲c̲o̲l̲o̲r̲_i = W_{\\color{…",
+    "KaTeX parse error: Undefined control sequence: \\normalcolor at position 67: …ange}\\mathbf{q}\\̲n̲o̲r̲m̲a̲l̲c̲o̲l̲o̲r̲_i^T\\color{mygr…",
+    "KaTeX parse error: Undefined control sequence: \\normalcolor at position 73: …ange}\\mathbf{q}\\̲n̲o̲r̲m̲a̲l̲c̲o̲l̲o̲r̲_i^T\\color{mygr…"
+   ]
+  },
+  {
+   "id": "2106.06437",
+   "title": "Feature Selection Tutorial with Python Examples",
+   "licence": "http://creativecommons.org/licenses/by/4.0/",
+   "source_equations": 16,
+   "ok": true,
+   "blocks": 151,
+   "equation_rows": 18,
+   "seconds": 0.2,
+   "drawn": 18,
+   "draw_errors": []
+  },
+  {
+   "id": "2508.07746",
+   "title": "A Tutorial: An Intuitive Explanation of Offline Reinforcement Learning Theory",
+   "licence": "http://creativecommons.org/licenses/by/4.0/",
+   "source_equations": 28,
+   "ok": true,
+   "blocks": 160,
+   "equation_rows": 30,
+   "seconds": 0.2,
+   "drawn": 30,
+   "draw_errors": []
+  },
+  {
+   "id": "2506.16486",
+   "title": "An introduction to Causal Modelling",
+   "licence": "http://creativecommons.org/licenses/by/4.0/",
+   "source_equations": 156,
+   "ok": false,
+   "error": "ImportError_: Pandoc couldn't read this file: \r\nError at \"source\" (line 1992, column 16):\r\nunexpected end of input\r\n\\end{document}\r\n               ^\r\n",
+   "seconds": 0.1
+  },
+  {
+   "id": "2101.00650",
+   "title": "A Tutorial on the Mathematical Model of Single Cell Variational Inference",
+   "licence": "http://creativecommons.org/licenses/by/4.0/",
+   "source_equations": 70,
+   "ok": true,
+   "blocks": 191,
+   "equation_rows": 70,
+   "seconds": 0.2,
+   "drawn": 70,
+   "draw_errors": []
+  }
+ ]
+}
